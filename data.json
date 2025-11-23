@@ -1,0 +1,122 @@
+[
+{
+    "nome": "Lewis Hamilton", 
+    "equipe": "Scuderia Ferrari",
+    "pais": "Reino Unido",
+    "numero": "44"
+}
+,{
+    "nome": "Charles Leclerc", 
+    "equipe": "Scuderia Ferrari",
+    "pais": "Mônaco",
+    "numero": "16"
+}
+,{
+    "nome": "Max Verstappen", 
+    "equipe": "Red Bull Racing",
+    "pais": "Países Baixos",
+    "numero": "1"
+}
+,{
+    "nome": "Yuki Tsunoda", 
+    "equipe": "Red Bull Racing",
+    "pais": "Japão",
+    "numero": "22"
+}
+,{
+    "nome": "George Russell", 
+    "equipe": "Mercedes",
+    "pais": "Reino Unido",
+    "numero": "63"
+}
+,{
+    "nome": "Andrea Kimi Antonelli", 
+    "equipe": "Mercedes",
+    "pais": "Itália",
+    "numero": "12"
+}
+,{
+    "nome": "Oscar Piastri", 
+    "equipe": "McLaren",
+    "pais": "Austrália",
+    "numero": "81"
+}
+,{
+    "nome": "Lando Norris", 
+    "equipe": "McLaren",
+    "pais": "Reino Unido",
+    "numero": "4"
+}
+,{
+    "nome": "Pierre Gasly", 
+    "equipe": "Alpine",
+    "pais": "França",
+    "numero": "10"
+}
+,{
+    "nome": "Franco Colapinto", 
+    "equipe": "Alpine",
+    "pais": "Argentina",
+    "numero": " - "
+}
+,{
+    "nome": "Fernando Alonso", 
+    "equipe": "Aston Martin",
+    "pais": "Espanha",
+    "numero": "14"
+}
+,{
+    "nome": "Lance Stroll", 
+    "equipe": "Aston Martin",
+    "pais": "Canadá",
+    "numero": "18"
+}
+,{
+    "nome": "Nico Hülkenberg", 
+    "equipe": "Kick Sauber",
+    "pais": "Alemanha",
+    "numero": "27"
+}
+,{
+    "nome": "Gabriel Bortoleto", 
+    "equipe": "Kick Sauber",
+    "pais": "Brasil",
+    "numero": "5"
+}
+,{
+    "nome": "Liam Lawson", 
+    "equipe": "Racing Bulls",
+    "pais": "Nova Zelândia",
+    "numero": "30"
+}
+,{
+    "nome": "Isack Hadjar", 
+    "equipe": "Racing Bulls",
+    "pais": "França",
+    "numero": "6"
+}
+,{
+    "nome": "Alexander Albon", 
+    "equipe": "Williams",
+    "pais": "Tailândia",
+    "numero": "23"
+}
+,{
+    "nome": "Carlos Sainz Jr.", 
+    "equipe": "Williams",
+    "pais": "Espanha",
+    "numero": "55"
+}
+,{
+    "nome": "Esteban Ocon", 
+    "equipe": "Haas F1 Team",
+    "pais": "França",
+    "numero": "31"
+}
+,{
+    "nome": "Oliver Bearman", 
+    "equipe": "Haas F1 Team",
+    "pais": "Reino Unido",
+    "numero": "87"
+}
+]

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <img src="logo.png" alt="Logo F1" width="100" height="100">
+    <title>Base de conhecimento - F1</title>
+</head>
+<body>
+    <header>
+      <h1>BASE DE CONHECIMENTO - FÓRMULA 1</h1>
+      <div>
+        <input type="text" placeholder="Digite um piloto">
+        <button onclick="iniciarBusca()">Buscar</button>
+      </div>
+    </header>
+   
+    <main>
+      <section class="card-container">
+        <!-- <article class="card">
+          <h2>Lewis Hamilton</h2>
+          <p>(Reino Unido, 1985)</p>
+          <p>Criado em Stevenage, começou no kart aos 8 anos. Campeão da F1 em 2008, 2014, 2015, 2017, 2018, 2019 e 2020, é o maior vencedor da história. Em 2025, faz sua estreia na Ferrari após longa trajetória na Mercedes.</p>
+        </article>
+
+        <article class="card">
+          <h2>Charles Leclerc</h2>
+          <p>(Mônaco, 1997)</p>
+          <p>Iniciou no kart em Mônaco, passou pela academia da Ferrari e estreou na F1 em 2018. Conhecido pela velocidade em classificações, já venceu corridas e busca seu primeiro título. </p>
+        </article>
+
+        <article class="card">
+          <h2>Max Verstappen</h2>
+          <p>(Países Baixos, 1997)</p>
+          <p>Começou no kart aos 4 anos, estreou na F1 em 2015. Campeão mundial em 2021, 2022 e 2023, é conhecido por sua agressividade e talento natural.</p>
+        </article>
+
+        <article class="card">
+          <h2>Yuki Tsunoda</h2>
+          <p>(Japão, 2000)</p>
+          <p>Começou no kart aos 4 anos, passou por várias categorias de base no Japão e Europa. Estreou na F1 em 2021 pela AlphaTauri, conhecido por sua velocidade e determinação.</p>
+        </article>
+
+        <article class="card">
+          <h2>George Russell</h2>
+          <p>(Reino Unido, 1998)</p>
+          <p>Campeão da Fórmula 2 em 2018, estreou na Williams em 2019. Desde 2022 corre pela Mercedes, já conquistando vitória e pódios.</p>
+        </article>
+
+        <article class="card">
+          <h2>Andrea Kimi Antonelli</h2>
+          <p> (Itália, 2006)</p>
+          <p>Considerado prodígio, campeão em categorias de base como Fórmula 4 e Fórmula Regional. Estreia na F1 em 2025 pela Mercedes, com apenas 19 anos.</p>
+        </article>
+
+        <article class="card">
+          <h2>Oscar Piastri</h2>
+          <p>(Austrália, 2001)</p>
+          <p>Campeão da Fórmula 2 em 2021, estreou na F1 em 2023 pela McLaren. Conhecido por sua consistência e talento promissor.</p>
+        </article>
+
+        <article class="card">
+          <h2>Lando Norris</h2>
+          <p>(Reino Unido, 1999)</p>
+          <p>Começou no kart aos 7 anos, passou por várias categorias de base no Reino Unido e Europa. Estreou na F1 em 2019 pela McLaren, conhecido por sua velocidade e carisma.</p>
+        </article>
+
+        <article class="card">
+          <h2>Pierre Gasly</h2>
+          <p>(França, 1996)</p>
+          <p>Começou no kart aos 4 anos, passou por várias categorias de base na França e Europa. Estreou na F1 em 2017 pela Toro Rosso, conhecido por sua velocidade e determinação.</p>
+        </article>
+
+        <article class="card">
+          <h2>Franco Colapinto</h2>
+          <p>(Argentina, 2000)</p>
+          <p>Começou no kart aos 8 anos, passou por várias categorias de base na Argentina e Europa. Estreou na F1 em 2025, conhecido por sua habilidade e determinação.</p>
+        </article>
+
+        <article class="card">
+          <h2>Fernando Alonso</h2>
+          <p>(Espanha, 1981)</p>
+          <p>Criado em Oviedo, começou no kart aos 3 anos. Campeão da F1 em 2005 e 2006, é conhecido por sua habilidade e experiência. Em 2025, continua competindo em alto nível pela Aston Martin.</p>
+        </article>
+
+        <article class="card">
+          <h2>Lance Stroll</h2>
+          <p>(Canadá, 1998)</p>
+          <p>Criado em Montreal, começou no kart aos 8 anos. Estreou na F1 em 2017 pela Williams, conhecido por sua determinação e habilidade. Em 2025, compete pela Aston Martin.</p>
+        </article>
+
+        <article class="card">
+          <h2>Nico Hülkenberg</h2>
+          <p>(Alemanha, 1987)</p>
+          <p>Campeão da GP2 em 2009, estreou na F1 em 2010. Conhecido pela consistência, e obtendo o seu primeiro pódio em 2025. Em 2025, corre pela Sauber.</p>
+        </article>
+
+        <article class="card">
+          <h2>Gabriel Bortoleto</h2>
+          <p>(Brasil, 2004)</p>
+          <p>Campeão da Fórmula 3 em 2023, campeão da Fórmula 2 em 2024, estreia na F1 em 2025 pela Sauber. Representa o retorno do Brasil à categoria após oito anos.</p>
+        </article>
+
+        <article class="card">
+          <h2>Lewis Hamilton</h2>
+          <p>(Reino Unido, 1985)</p>
+          <p>Criado em Stevenage, começou no kart aos 8 anos. Campeão da F1 em 2008, 2014, 2015, 2017, 2018, 2019 e 2020, é o maior vencedor da história. Em 2025, faz sua estreia na Ferrari após longa trajetória na Mercedes.</p>
+        </article>
+
+        <article class="card">
+          <h2>Liam Lawson</h2>
+          <p>(Nova Zelândia, 2002)</p>
+          <p>Substituiu pilotos em 2023 e impressionou. Em 2025, ganha vaga fixa na RB.</p>
+        </article>
+
+        <article class="card">
+          <h2>Isack Hadjar</h2>
+          <p>(França, 2004)</p>
+          <p>Campeão em categorias de base, estreia na F1 em 2025 pela RB.</p>
+        </article>
+
+        <article class="card">
+          <h2>Alexander Albon</h2>
+          <p>(Tailândia, 1996)</p>
+          <p>Estreou em 2019 pela Toro Rosso, passou pela Red Bull e desde 2022 é peça-chave na Williams.</p>
+        </article>
+
+        <article class="card">
+          <h2>Carlos Sainz Jr.</h2>
+          <p>(Espanha, 1994)</p>
+          <p>Filho do bicampeão mundial de rali Carlos Sainz. Estreou em 2015 pela Toro Rosso, passou por Renault, McLaren e Ferrari. Em 2025, corre pela Williams.</p>
+        </article>
+
+        <article class="card">
+          <h2>Esteban Ocon</h2>
+          <p>(França, 1996)</p>
+          <p>Criado em Évreux, começou no kart aos 6 anos. Estreou na F1 em 2016 pela Manor, passou pela Force India e desde 2020 corre pela Alpine. Conhecido por sua consistência e habilidade em ultrapassagens.</p>
+        </article>
+
+        <article class="card">
+          <h2>Oliver Bearman</h2>
+          <p>(Reino Unido, 2005)</p>
+          <p>Jovem talento britânico, começou no kart aos 7 anos. Campeão da Fórmula 3 em 2022, estreou na Fórmula 2 em 2023. Em 2025, faz sua estreia na F1 pela Alfa Romeo.</p>
+        </article>
+      -->
+      </section>
+    </main>
+
+    <footer>
+      <ul>
+        <li>
+          <a href="https://github.com/Maria-souzar">Github</a>
+        </li>
+        <li>
+          <a href="www.linkedin.com/in/maria-eduarda-de-souza-ribeiro-a160a72aa">Linkedln</a>
+        </li>
+      </ul>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
