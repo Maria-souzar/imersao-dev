@@ -15,13 +15,13 @@
     "nome": "Max Verstappen", 
     "equipe": "Red Bull Racing",
     "pais": "Países Baixos",
-    "numero": "1"
+    "numero": "3"
 }
 ,{
-    "nome": "Yuki Tsunoda", 
+    "nome": "Isack Hadjar", 
     "equipe": "Red Bull Racing",
-    "pais": "Japão",
-    "numero": "22"
+    "pais": "França",
+    "numero": "6"
 }
 ,{
     "nome": "George Russell", 
@@ -73,13 +73,13 @@
 }
 ,{
     "nome": "Nico Hülkenberg", 
-    "equipe": "Kick Sauber",
+    "equipe": "Audi F1 Team",
     "pais": "Alemanha",
     "numero": "27"
 }
 ,{
     "nome": "Gabriel Bortoleto", 
-    "equipe": "Kick Sauber",
+    "equipe": "Audi F1 Team",
     "pais": "Brasil",
     "numero": "5"
 }
@@ -88,12 +88,6 @@
     "equipe": "Racing Bulls",
     "pais": "Nova Zelândia",
     "numero": "30"
-}
-,{
-    "nome": "Isack Hadjar", 
-    "equipe": "Racing Bulls",
-    "pais": "França",
-    "numero": "6"
 }
 ,{
     "nome": "Alexander Albon", 
@@ -118,5 +112,17 @@
     "equipe": "Haas F1 Team",
     "pais": "Reino Unido",
     "numero": "87"
+}
+,{
+    "nome": "Valtteri Bottas", 
+    "equipe": "Cadillac",
+    "pais": "Finlândia",
+    "numero": "77"
+}
+,{
+    "nome": "Sergio Pérez", 
+    "equipe": "Cadillac",
+    "pais": "México",
+    "numero": "11"
 }
 ]
