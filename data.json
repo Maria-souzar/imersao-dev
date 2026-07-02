@@ -45,7 +45,7 @@
     "nome": "Lando Norris", 
     "equipe": "McLaren",
     "pais": "Reino Unido",
-    "numero": "4"
+    "numero": "1"
 }
 ,{
     "nome": "Pierre Gasly", 
@@ -57,7 +57,7 @@
     "nome": "Franco Colapinto", 
     "equipe": "Alpine",
     "pais": "Argentina",
-    "numero": " - "
+    "numero": "43"
 }
 ,{
     "nome": "Fernando Alonso", 
@@ -88,6 +88,12 @@
     "equipe": "Racing Bulls",
     "pais": "Nova Zelândia",
     "numero": "30"
+}
+,{
+    "nome": "Arvid Lindblad", 
+    "equipe": "Racing Bulls",
+    "pais": "Inglaterra",
+    "numero": "41"
 }
 ,{
     "nome": "Alexander Albon", 
